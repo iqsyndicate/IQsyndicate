@@ -9,6 +9,7 @@ export type NavLink = {
 };
 
 export const NAV_LINKS: NavLink[] = [
+  { label: "Home",                href: "/" },
   { label: "About",              href: "/about" },
   { label: "Insights",           href: "/insights" },
   // Services removed from navigation as requested
